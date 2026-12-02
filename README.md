@@ -1,4 +1,4 @@
-**Video de demostración (YouTube): [Laboratorio M2 - Emmanuel Rodriguez, 20250798](https://youtu.be/3x4dwhqNT2I)**
+**Video de demostración (YouTube): https://youtu.be/3x4dwhqNT2I**
 
 # Laboratorio M2: Protección de un servidor web publicado
 
